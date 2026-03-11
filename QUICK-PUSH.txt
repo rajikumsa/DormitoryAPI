@@ -1,0 +1,20 @@
+═══════════════════════════════════════════════════════════
+  QUICK PUSH INSTRUCTIONS - Run these commands NOW
+═══════════════════════════════════════════════════════════
+
+STEP 1: Create repository on GitHub
+   → Go to: https://github.com/new
+   → Name: Dormitory-API
+   → DO NOT check "Add README"
+   → Click "Create repository"
+
+STEP 2: Open Git Bash or PowerShell and run:
+
+   cd "c:\Users\rajak\Documents\DormitoryAPI"
+   git add .
+   git commit -m "Initial commit"
+   git push -u origin master
+
+OR just double-click: PUSH-NOW.bat
+
+═══════════════════════════════════════════════════════════

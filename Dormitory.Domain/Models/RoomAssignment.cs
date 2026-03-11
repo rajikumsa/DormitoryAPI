@@ -1,14 +1,16 @@
-﻿using System.ComponentModel.DataAnnotations;
-
-namespace universityDormitoryAPI.Models
-{
-    public class RoomAssignment
+﻿namespace Dormitory.Domain.Models;
+    using Dormitory.Domain.Audit;
+    public class RoomAssignment 
     {
-        [Key] public string? StudentID { get; set; }
-        public int RoomNumber { get; set; } 
-        public string? Block { get; set; }
-        public string? Ground { get; set; }
-        public string? Year { get; set; }
-        
-    }
+        public int Id { get; set; }
+        public string StudentId { get; set; }
+        public string BlockId { get; set; }
+        public int BlockRoomId { get; set; }
+        public string Name { get; set; } 
+        public DateTime AssignmentDate { get; set; }
+        public virtual Student Student { get; set; }
+        public virtual BlockRoom BlockRoom { get; set; }
+
+  
 }
+

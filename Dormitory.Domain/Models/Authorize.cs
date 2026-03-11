@@ -1,0 +1,11 @@
+﻿namespace Dormitory.Domain.Models
+{
+    public class Authorize
+    {
+   
+            public string Username { get; set; }
+            public string Password { get; set; }
+            public string Action { get; set; }
+   
+    }
+}
